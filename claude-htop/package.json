@@ -1,0 +1,22 @@
+{
+  "name": "claude-htop",
+  "version": "1.0.2",
+  "description": "htop-style terminal monitor for Claude Code sessions",
+  "main": "htop.js",
+  "bin": {
+    "claude-htop": "./htop.js"
+  },
+  "keywords": [
+    "claude",
+    "terminal",
+    "htop",
+    "monitor",
+    "cli"
+  ],
+  "author": "Manjunath",
+  "license": "MIT",
+  "files": [
+    "htop.js",
+    "README.md"
+  ]
+}
